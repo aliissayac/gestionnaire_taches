@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+public/build/
+public/hot/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.env.local
+
+# Local databases
+*.sqlite
+*.sqlite3
+database/database.sqlite
+
+# Logs
+*.log
+storage/logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Caches
+.phpunit.result.cache
+.phpunit.cache/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.nova/
+.zed/
+
+# Agent/editor local state
+.codex/
+.cursor/
